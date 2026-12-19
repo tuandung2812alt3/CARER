@@ -1,0 +1,34 @@
+# Data & checkpoints
+data/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.csv
+*.csv.gz
+*.tab
+*.tsv
+*.jsonl
+*.parquet
+
+# Logs & secrets
+*.log
+.env
+.env.*
+
+# Python & OS misc
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
